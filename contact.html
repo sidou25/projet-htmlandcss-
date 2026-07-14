@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Get in touch with SM — questions, projects, or collaboration ideas." />
+    <title>Contact — SM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">
+        <span class="brand-mark">SM</span>
+        SM<span class="cursor">_</span>
+      </a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="contact.html" aria-current="page">contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <p class="eyebrow">$ send --message</p>
+        <h1>Get in touch</h1>
+        <p>Have a question, a project, or just want to say hello? Fill out the form below or reach out directly.</p>
+      </section>
+
+      <div class="contact-wrapper">
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-window">
+          <div class="term-window">
+            <div class="term-bar">
+              <div class="term-dots"><span></span><span></span><span></span></div>
+              <span class="term-title">contact_form.sh</span>
+            </div>
+            <form class="contact-form" action="#" method="post">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?">
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+              <button type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info">
+          <h2>Contact details</h2>
+
+          <div class="info-item">
+            <i class="fas fa-location-dot"></i>
+            <span>Algiers, Algeria</span>
+          </div>
+
+          <h2 class="second">Follow us</h2>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/fikra____dz" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://github.com/TesYTB" target="_blank" rel="noopener" aria-label="GitHub — TesYTB">
+              <i class="fab fa-github"></i>
+            </a>
+             <a href="https://github.com/sidou25" target="_blank" rel="noopener" aria-label="GitHub — sidou25">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 SM — built line by line.</p>
+    </footer>
+  </body>
+</html>
